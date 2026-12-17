@@ -1,7 +1,72 @@
-# Weather App
+# 🌤️ Weather App
 
-## Overview
+A clean, cross-platform desktop **Weather App** built with **Python**, **PyQt5**, and the **OpenWeatherMap API**. Look up current weather conditions for any city worldwide with encrypted HTTPS requests and clear error handling.
 
-This Weather App is a simple application that allows users to check current weather conditions, forecasts, and other meteorological data for any location worldwide. It fetches real-time data from a weather API (e.g., OpenWeatherMap) and displays it in a user-friendly interface. The app is designed for quick weather lookups, making it useful for daily planning or travel.
+---
 
-This project is ideal for beginners learning API integration, GUI development, or web scraping in Python, and can be extended for more features like notifications or historical
+## ✨ Features
+- Real-time current weather lookup by city name (temperature, feels-like, humidity, wind speed, and atmospheric pressure)
+- Clean card-style **PyQt5** desktop interface
+- Keyboard-friendly search (press **Enter** or click **Get Weather**)
+- Encrypted **HTTPS** API requests with timeouts and clear error messages
+- Environment-based API key configuration (no hardcoded secrets)
+
+---
+
+## ⚙️ Installation & Setup
+
+### Prerequisites
+- Python 3.8+
+- A free API key from [OpenWeatherMap](https://openweathermap.org/api)
+
+### Steps
+```bash
+# Clone the repository
+git clone https://github.com/CodeX0610/Weather-App.git
+
+# Navigate into the project directory
+cd Weather-App
+
+# Install dependencies
+pip install -r requirements.txt
+```
+
+### Configure Your API Key
+Set the `OPENWEATHERMAP_API_KEY` environment variable before running the app:
+
+* **Linux / macOS:**
+  ```bash
+  export OPENWEATHERMAP_API_KEY="your_api_key_here"
+  python3 Weather.py
+  ```
+* **Windows (PowerShell):**
+  ```powershell
+  $env:OPENWEATHERMAP_API_KEY="your_api_key_here"
+  python Weather.py
+  ```
+
+---
+
+## 🚀 Usage
+1. Launch the application with `Weather.py`.
+2. Type a city name (e.g., `Agartala`, `London`, `New York`).
+3. Press **Enter** or click **Get Weather** to view current conditions.
+
+---
+
+## 🧑‍💻 Author
+- [CodeX0610](https://github.com/CodeX0610)
+
+---
+
+## 🤝 Contributing
+Contributions are welcome!
+1. Fork the repository
+2. Create a new branch (`git checkout -b feature-xyz`)
+3. Commit your changes
+4. Open a Pull Request
+
+---
+
+## 📜 License
+This project is licensed under the [MIT License](LICENSE).
